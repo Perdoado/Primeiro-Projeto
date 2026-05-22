@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="PT-BR" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Projeto Web</title>
+
+    <!-- Incluir biblioteca CDN Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style></style>
+</head>
+<body class="bg-orange-200">
+    <div class="w-full mx-auto container bg-[#4B2E2B]">
+        <div class="w-full p-1 flex">
+        <div class="w-3/12">
+            <img src="imagens/logotipo-novo.png" alt="Logotipo" class="w-40"> 
+        </div>
+        <div class="w-9/12">
+            <div class="w-full h-full flex justify-end items-center gap-10 pr-10">
+                <div><a class="p-5 text-[#F5E6D3] rounded-xl hover:bg-red-950 hover:text-white transition duration-300 "href="index.html">Home</a></div> 
+                <div><a class="p-5 text-[#F5E6D3] rounded-xl hover:bg-red-950 hover:text-white transition duration-300 "href="quem-somos.html">Quem somos</a></div>
+                <div><a class="p-5 text-[#F5E6D3] rounded-xl hover:bg-red-950 hover:text-white transition duration-300 "href="fale-conosco.html">Fale conosco</a></div>
+            </div>
+        </div>
+        </div>
+        <!-- Fim cabeçalho -->
+        
+        <!-- Início banner -->
+        <div class="w-full h-96 bg-[url(imagens/banner.png)] bg-cover bg-center flex flex-col justify-end items-center pb-10">
+            <h1 class="text-6x1 font-bold text-[#F5E6D3]">Aura Café Especial</h1>
+            <h4 class="text-lg text-[#F5E6D3]">Ea quam aliquam blanditiis, veritatis expedita, asperiores, ullam similique quae aperiam ipsum aut molestiae saepe sed esse debitis!</h4>
+            <button class="bg-[#4B2E2B] px-5 py-2 rounded-x1 hover:bg-red-700 hover:cursor-pointer transition duration-300 text-[#F5E6D3]">Ver mais</button>
+            
+        </div>
+        <!-- Fim banner -->
+        
+        <!-- Inicio Conteúdo -->
+        <div class="w-full flex flex-col md:flex-row gap-4 p-4">
+            
+            <!-- Caixa 1 -->
+            <div class="w-full flex flex-col gap-2 shadow-[0_0_15px_black]">
+                <img src="imagens/caixa1.jpg" alt="caixa1" class="w-full " />
+                <h2 class="flex justify-center text-[#F5E6D3]">Caixa 1</h2>
+                <p class="pl-2 text-[#E6D3B3] px-1 text-justify ">Unde repudiandae cum laborum minima? Mollitia dolorem quam numquam quas, error iusto eum sunt neque perferendis nam nobis iste ad dicta sapiente?</p>
+            </div>
+
+            <!-- Caixa 2 -->
+            <div class="w-full flex flex-col gap-2 shadow-[0_0_15px_black]">
+                <img src="imagens/caixa2.jpg" alt="caixa2" class="w-full " />
+                <h2 class="flex justify-center text-[#F5E6D3]">Caixa 1</h2>
+                <p class="pl-2 text-[#E6D3B3] px1 text-justify">Illum, harum? Voluptas veritatis tempora repellat sit officia, saepe voluptate consequuntur, animi blanditiis quidem pariatur, enim voluptates eaque mollitia quas minima accusamus?</p>
+            </div>
+
+            <!-- Caixa 3 -->
+            <div class="w-full flex flex-col gap-2 shadow-[0_0_15px_black]">
+                <img src="imagens/caixa3.jpg" alt="caixa3" class="w-full " />
+                <h2 class="flex justify-center text-[#F5E6D3]">Caixa 1</h2>
+                <p class="pl-2 text-[#E6D3B3] px-1 text-justify">Rerum facere, enim dignissimos natus iure voluptas delectus! Ipsa recusandae voluptas laborum exercitationem rem. In temporibus beatae nesciunt minima distinctio!</p>
+            </div>
+        </div>
+        <!-- Fim Conteúdo -->
+
+         <!-- Início Rodapé -->
+        <div class="w-full bg-[#3b2220] p-1 flex">
+
+            <!-- Logotipo -->
+            <div class="w-2/12 ">
+                <img src="imagens/logotipo-novo-semfundo.png" alt="Logotipo" class="w-40"> 
+            </div>
+
+            <!-- Menú -->
+            <div class="w-8/12 justify-end items-end">
+                <div class="w-full h-full flex flex-col items-end gap-1 pr-10">
+                    <div><a class="p-5 text-[#F5E6D3] rounded-xl "href="index.html">Home</a></div> 
+                    <div><a class="p-5 text-[#F5E6D3] rounded-xl "href="quem-somos.html">Quem somos</a></div>
+                    <div><a class="p-5 text-[#F5E6D3] rounded-xl "href="fale-conosco.html">Fale conosco</a></div>
+                </div>
+            </div>
+
+            <!-- Redes Sociais  -->
+            <div class="w-2/12 text-[#F5E6D3] flex flex-col flex-end items-end justify-start gap-3 pr-5">
+                <h1 class="text-lg whitespace-nowrap">Redes Sociais</h1>
+                <div class=" flex flex-row gap-4 text-2xl">
+                    <a href="https://www.facebook.com"><i class="fa-brands fa-facebook hover:text-blue-500"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram hover:text-pink-500"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter hover:text-gray-950"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <!-- Fim Rodapé -->
+    </div>
+</body>
+</html>
